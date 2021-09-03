@@ -35,3 +35,7 @@ NCP目前是免费并且开源，你可以根据插件功能来适当选择。
 注意: Nocheatplus.mods.zombe.fly 仅仅给予 zombes fly mod 的权限，你还需要 添加 nocheatplus.checks.moving.survivalfly 权限使其搭配使用并正常工作
 
 # NCP支持MCMMO 和  Citizens 吗？
+NoCheatPlus 在编写时，没有与任何插件进行兼容，因为这样做，对我们更新十分煎熬。所以我们额外提供了一个附属插件来解决这种情况，他就是 CompatNoCheatPlus
+
+CNCP 和 NCP 共同配合使用，可以和 mcMMO, Citizens 或者其他与CNCP兼容的插件一起使用。
+如果你想给 CNCP 在兼容方面的意见，请联系 @asofold
