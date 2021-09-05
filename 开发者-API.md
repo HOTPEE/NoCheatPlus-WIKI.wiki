@@ -11,7 +11,7 @@ Repositories:
     </repository>
 
 
-Depend on NoCheatPlus (snapshot):
+依赖 NoCheatPlus:
 
     <dependency>
       <groupId>fr.neatmonster</groupId>
