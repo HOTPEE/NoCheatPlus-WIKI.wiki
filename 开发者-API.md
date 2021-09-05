@@ -13,9 +13,9 @@ Repositories:
 
 Depend on NoCheatPlus (snapshot):
 
-   <dependency>
-     <groupId>fr.neatmonster</groupId>
-     <artifactId>nocheatplus</artifactId>
-     <version>3.16.1-SNAPSHOT</version>
-     <scope>provided</scope>
-   </dependency>
+    <dependency>
+      <groupId>fr.neatmonster</groupId>
+      <artifactId>nocheatplus</artifactId>
+      <version>3.16.1-SNAPSHOT</version>
+      <scope>provided</scope>
+    </dependency>
