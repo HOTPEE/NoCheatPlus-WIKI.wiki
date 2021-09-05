@@ -19,3 +19,8 @@ Repositories:
       <version>3.16.1-SNAPSHOT</version>
       <scope>provided</scope>
     </dependency>
+
+# 插件API
+可以通过: `NCPAPIProvider.getNocheatPlusAPI()` 方法来获取NCPAPI
+
+但是这个API只包含少量方法，但是足够用，如果你需要更多，请注册 IGenericInstanceRegistry Handle
